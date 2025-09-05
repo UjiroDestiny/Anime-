@@ -1,0 +1,191 @@
+body{
+    background-color: black;
+}
+
+.anime{
+    display: flex;
+    margin-left: 100px;
+}
+
+.anime a{
+    text-decoration: none;
+    color: aliceblue;
+    margin-left: 5px;
+    padding: 5px;
+    padding-left: 1px;
+}
+.anime a :hover{
+    background-color: #ee0654;
+    border-radius: 3%;
+    transition: all .5s;
+}
+.anime a:hover::before{
+    width: 100%;
+}
+.Saerch{
+    margin-left: 450px;
+    margin-top: 25px;
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+.Ragna{
+    background-color: #ee0654;
+    color: white;
+    padding: 10px;  
+    padding-left: 100px;  
+    width: 92%;
+    height: 20px;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    padding: 10px;
+}
+.img1{
+    display: flex;
+    gap: 5rem;
+    font-size: larger;
+    color: #ee0654;
+    margin-left: 100px;
+}
+button{
+    background-color: #ee0654;
+    color: hsl(0, 0%, 81%);
+}
+.photo{
+    margin-left: 270px;
+}
+.link{
+    display: flex;
+}
+
+.links a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #808080;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0 10px;
+    margin: 0 30px;
+    position: relative;
+    margin-left: 340px;
+ }
+
+ .links a:hover{
+    color: #fff;
+ }
+
+ .links a::before{
+    content: '';
+    position: absolute;
+    bottom: 1px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #ee0654;
+    transition: all .5s;  
+ }
+
+ .links a:hover::before{
+    width: 100%;
+ } 
+
+.Episodes{
+    background-color: #1414148c;
+    font-size: large;
+    color: white;
+    padding: 10px;
+    margin-left: 100px;  
+    padding-left: 100px;  
+    width: 72%;
+    height: 20px;
+}
+.shift{
+    margin-left: 44rem;
+}
+.E123{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+    margin-left: 80px;
+    cursor: progress;
+}
+.E456{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+    margin-left: 80px;
+}
+
+.E789{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+    margin-left: 80px;
+}
+
+.E101112{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+    margin-left: 80px;
+}
+/* .box{
+    background-color: #eee;
+    width: 330px;
+    height: 50px;
+    border-radius: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 0px 25px;
+}
+input{
+    width: 240px;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 18px;
+}
+.fa-solid:hover{
+    color: orangered;
+    cursor: pointer;
+    
+} */
+.container1{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
+.container2{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
+.container3{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
+.container4{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
+.container5{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
+.container6{
+    display: flex;
+    gap: 1rem;
+    padding: 15px;
+    margin-left: 85px;
+}
